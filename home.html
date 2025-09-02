@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+        <title>Frontend Training</title>
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" sizes="48x48 48x48 48x48" href="images/favicon.png" type="image/x-icon" />
+        <link rel="stylesheet" href="css/home.css">
+    </head>
+    <body>
+        <nav id="navigation">
+            <div>
+                <a class="banner" href="#">Frontend Training</a>
+            </div>
+            <div>
+                <a href="/read_more.html" target="reg">Register</a>
+                <a href="#about">About</a>
+                <a href="#teachers">Instructor</a>
+                <a href="#feedbacks">Testimonials</a>
+            </div>
+            
+        </nav>
+        
+        <main>
+            <header>
+                <h1 role="heading" aria-level="1">Welcome to frontend learning</h1>
+                <p>In this course we will finish several frontend tools and technologies starting from Html & Css to React.ja and Typescript</p>
+                <a href="/read_more.html" target="_parent">Read More</a>
+            </header>
+            <div>
+                <button type="button" onclick="showHIddenMessage()">Click Me!</button>
+                <p id="hidden-text"></p>
+            </div>
+            <div>
+                <h3>Unordred List</h3>
+                <ul type="square">
+                    <li>Blender</li>
+                    <li>Toaster</li>
+                    <li>Vacuume</li>
+                </ul>
+                <h3>Ordred List</h3>
+                <ol type="A">
+                    <li>Blender</li>
+                    <li>Toaster</li>
+                    <li>Vacuume</li>
+                </ol>
+                <h3>Description List</h3>
+                <dl>
+                    <dt>Blendan Smooth</dt>
+                    <dd>Originally a margarita maker, they are now an aspiring load balancer.</dd>
+                    <dt>Toasty McToastface</dt>
+                    <dd>Formerly partially to fully baked, they are now an aspiring nuclear codes handler.</dd>
+                </dl>
+            </div>
+            <article>Aritcle 1</article>
+            <article>Aritcle 2</article>
+            <article contenteditable="true" class="editable-text">Edit this article</article>
+        </main>
+        <aside>
+            <fieldset>
+                <legend>
+                    Who is aspiring load balancer
+                </legend>
+                <ur>
+                    <li>
+                        <input type="radio" name="q" value="blendan">
+                        <label for="qblendan">Blendan Smooth</label>
+                    </li>
+                    <li> 
+                        <input type="radio" name="q" value="hoover">
+                        <label for="qhoover">Hoover Sukhdeep</label>
+                    </li>
+                </ur>
+            </fieldset>
+        </aside>
+        
+        
+        <footer>
+            <p>&copy;2025 Frontend Training. All rights reserved.</p>
+        </footer>
+
+        <script>
+            function showHIddenMessage(){
+                document.getElementById("hidden-text").innerHTML = "I was hidden until you clicked me."
+            }
+        </script>
+    </body>
+</html>
